@@ -61,9 +61,9 @@
 .slidev-layout .flow.sm { gap: .4rem; }
 .slidev-layout .node { border: 2px solid var(--teal); padding: .75rem 1rem; color: var(--ink); font: 600 .82rem 'IBM Plex Mono', monospace; }
 .slidev-layout .node.sm { padding: .45rem .7rem; font-size: .68rem; }
-.slidev-layout .node.c-acid { border-color: var(--acid); }
+.slidev-layout .node.c-acid, .slidev-layout .node.node-acid { border-color: var(--acid); }
 .slidev-layout .node.c-teal { border-color: var(--teal); }
-.slidev-layout .node.c-coral { border-color: var(--coral); }
+.slidev-layout .node.c-coral, .slidev-layout .node.node-coral { border-color: var(--coral); }
 .slidev-layout .node.c-violet { border-color: var(--violet); }
 .slidev-layout .node.c-sky { border-color: var(--sky); }
 .slidev-layout .arrow { color: var(--coral); font-size: 1.5rem; }
@@ -185,3 +185,8 @@
 .slidev-page-11 .stage-dot:nth-child(5),
 .slidev-page-12 .stage-dot:nth-child(5),
 .slidev-page-13 .stage-dot:nth-child(5) { background: var(--sky) !important; box-shadow: 0 0 0 3px rgba(91,192,235,.22) !important; }
+/* 10-min deck: neutral blocks for single-accent slides, vertically centered content */
+.slidev-layout .workflow-block.block-neutral { border-color: #34434a; background: #17232b; }
+.slidev-layout.deck-10:not(:has(.kcd-cover)) { display: flex; flex-direction: column; justify-content: center; padding-bottom: 3.5rem; }
+.slidev-layout.deck-10 .speaker-intro-layout { flex: none; margin-top: 1.5rem; }
+:root { --pink: #e27bbf; }
